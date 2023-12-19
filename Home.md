@@ -1,1 +1,0 @@
-Welcome to the Lab-View-Captured-Traffic-in-Wireshark wiki!
