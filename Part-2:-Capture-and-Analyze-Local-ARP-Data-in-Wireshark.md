@@ -1,4 +1,5 @@
-Part 2: Capture and Analyze Local ARP Data in Wireshark
+**Part 2: Capture and Analyze Local ARP Data in Wireshark**
+
 In Part 2 of this lab, you will ping another PC on the LAN and capture ARP requests and replies in Wireshark. You will also look inside the frames captured for specific information. This analysis should help to clarify how packet headers are used to transport data to their destination.
 
 Step 1: Retrieve your PC’s interface addresses.
