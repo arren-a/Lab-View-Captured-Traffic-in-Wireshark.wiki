@@ -28,6 +28,7 @@ Wireshark is a software protocol analyzer, or "packet sniffer" application, used
 Wireshark is a useful tool for anyone working with networks and can be used with most labs in the Cisco courses for data analysis and troubleshooting. This lab provides instructions for downloading and installing Wireshark, although it may already be installed. In this lab, you will use Wireshark to capture ARP exchanges on the local network.
 
 **Required Resources**
+
 * 1 PC (Windows 10)
 * internet access
 * Additional PC(s) on a local-area network (LAN) will be used to reply to ping requests. If no additional PCs are on the LAN, the default gateway address will be used to reply to the ping requests.
